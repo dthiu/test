@@ -1,0 +1,43 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@* Views/Shared/_Header.cshtml *@
+<header class="site-header" role="banner">
+    <div class="container header-bar">
+        <!-- Left -->
+        <button class="btn-icon" id="btnMenu" aria-label="Mở menu" aria-expanded="false" aria-controls="mainNav">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+                <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+        </button>
+        <a class="section-title" asp-controller="Cards" asp-action="Index">Thẻ tín dụng</a>
+
+        <!-- Center -->
+        <a class="logo" asp-controller="Home" asp-action="Index" aria-label="Trang chủ">
+            <img src="~/img/logo-vib.svg" alt="VIB" />
+        </a>
+
+        <!-- Right -->
+        <div class="header-actions">
+            <a class="hotline" href="tel:19002200">1900 2200</a>
+            <button class="btn-icon" id="btnSearch" aria-label="Tìm kiếm">
+                <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none" />
+                    <path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Off-canvas menu -->
+    <nav id="mainNav" class="drawer" aria-label="Menu chính">
+        <ul>
+            <li><a asp-controller="Products" asp-action="Index">Sản phẩm</a></li>
+            <li><a asp-controller="Offers" asp-action="Index">Ưu đãi</a></li>
+            <li><a asp-controller="Support" asp-action="Index">Hỗ trợ</a></li>
+            <li><a asp-controller="Contact" asp-action="Index">Liên hệ</a></li>
+        </ul>
+    </nav>
+</header>
